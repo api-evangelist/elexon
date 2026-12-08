@@ -66,13 +66,13 @@
 
 Elexon is the UK's Balancing and Settlement Code (BSC) Company, responsible for administering the electricity balancing and settlement arrangements in Great Britain. As the operator of the Balancing Mechanism Reporting Service (BMRS), Elexon publishes a publicly accessible REST API — the Insights Solution API — that provides free, no-key access to real-time and historical data from the UK electricity market. The API covers balancing mechanism dynamic and physical data per Balancing Mechanism Unit (BMU), bid-offer acceptances, balancing services adjustments, physical notifications, generation availability forecasts, settlement reports, meter readings, and UK market transparency data mandated under European legislation. All data is returned in JSON, XML, or CSV format. A companion near-real-time push service (IRIS — Insights Real-time Information Service) streams the same datasets over WebSocket/STOMP for latency-sensitive consumers. The API is freely accessible to industry participants and the public with no registration or API key required, and data may be reused with attribution ("Contains BMRS data © Elexon Limited copyright and database right").
 
-**Areas:** Electricity · Energy · UK Energy Market · Balancing Mechanism · Settlement · Meter Readings · Market Transparency · BMRS · Electricity Grid · Power Generation · United Kingdom
+**Areas:** Electricity · Energy · UK Energy Market · Balancing Mechanism · Settlement · Meter Readings · Market Transparency · BMRS · Electric Grid · Power Generation · United Kingdom
 
 ## Elexon on APIs.io
 
 Everything profiled for Elexon is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/elexon/](https://apis.io/providers/elexon/)** — or go straight to one of the APIs or properties below.
 
-### APIs (32)
+### APIs (33)
 
 - [Elexon Balancing Mechanism Dynamic API](https://apis.io/apis/elexon/elexon-balancing-mechanism-dynamic-api/) — Dynamic data.
 - [Elexon Balancing Mechanism Physical API](https://apis.io/apis/elexon/elexon-balancing-mechanism-physical-api/) — Physical data consists of PN, QPN, MILS, & MELS.
@@ -106,6 +106,7 @@ Everything profiled for Elexon is published on APIs.io rather than in this repos
 - [Elexon System API](https://apis.io/apis/elexon/elexon-system-api/) — Transmission System data.
 - [Elexon System forecast API](https://apis.io/apis/elexon/elexon-system-forecast-api/) — Transmission System forecasts
 - [Elexon Temperature API](https://apis.io/apis/elexon/elexon-temperature-api/) — Daily average & reference temperatures.
+- [Elexon Insights API](https://apis.io/apis/elexon/elexon-insights-api/) — REST API providing balancing mechanism data and other market information.
 
 ### Published properties
 
@@ -117,7 +118,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Elexon Agentic Access](https://apis.io/agentic-access/elexon/elexon-agentic-access/)
 
-#### JSON Schema (295)
+#### JSON Schema (369)
 
 The data models the API reads and writes.
 
@@ -146,14 +147,15 @@ The data models the API reads and writes.
 - [Insights.Api.Models.Responses.Balancing.DatasetRows.BidOfferAcceptanceLevelDatasetResponse](https://apis.io/schemas/elexon/Insights.Api.Models.Responses.Balancing.DatasetRows.BidOfferAcceptanceLevelDatasetResponse/)
 - [Insights.Api.Models.Responses.Balancing.DatasetRows.BidOfferDatasetResponse](https://apis.io/schemas/elexon/Insights.Api.Models.Responses.Balancing.DatasetRows.BidOfferDatasetResponse/)
 - [Insights.Api.Models.Responses.Balancing.DatasetRows.CreditDefaultNoticeDatasetResponse](https://apis.io/schemas/elexon/Insights.Api.Models.Responses.Balancing.DatasetRows.CreditDefaultNoticeDatasetResponse/)
-- …and 270 more published on APIs.io
+- …and 344 more published on APIs.io
 
-#### JSON-LD (2)
+#### JSON-LD (3)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Api Context](https://apis.io/jsonld/elexon/api/)
 - [context Context](https://apis.io/jsonld/elexon/context/)
+- [Elexon Context](https://apis.io/jsonld/elexon/elexon-context/)
 
 #### Examples (20)
 
@@ -211,11 +213,12 @@ Postman and Open Collection request collections.
 - [Insights.Api Balancing Mechanism Dynamic REMIT API](https://apis.io/collections/elexon/open-elexon-remit-api/)
 - …and 7 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Elexon — jsonschema rules](https://apis.io/rules/elexon/elexon-jsonschema-spectral-rules/)
+- [Elexon API Rules](https://apis.io/rules/elexon/elexon-rules/)
 
 #### Security (1)
 
@@ -245,26 +248,31 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://elexon.co.uk)
-- [Documentation](https://bmrs.elexon.co.uk/api-documentation/guidance)
+- [Website](https://www.elexon.co.uk)
+- [Documentation](https://developer.data.elexon.co.uk/)
+- [Getting started](https://developer.data.elexon.co.uk/)
+- [API reference](https://developer.data.elexon.co.uk/)
+- [Sign up](https://www.elexon.co.uk/2026/02/04/register-to-vote-for-sses-technical-and-security-group-members/)
+- [Changelog](https://www.elexon.co.uk/bsc/change/releases/)
 - [Blog](https://www.elexon.co.uk/news-insights/)
 - [Terms of service](https://www.elexon.co.uk/bsc/data/balancing-mechanism-reporting-agent/copyright-licence-bmrs-data/)
+- [Privacy policy](https://www.elexon.co.uk/corporate-policies/privacy-policy/)
 - [Status](https://status.elexon.co.uk/)
 
 ## API Evangelist rating
 
-**Kin Score 32.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 50.3 |
+| Contract quality | 60.3 |
 | Contract governance | 9.8 |
-| Operational transparency | 28.9 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 26.2 |
-| Access clarity | 15.8 |
+| Access clarity | 21.3 |
 
-**Agent readiness 23.6** — agent-aware
+**Agent readiness 22.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -287,8 +295,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 12.3** — Energy & Utilities
+**Regulatory alignment 7.4** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/elexon/](https://apis.io/providers/elexon/).
 
