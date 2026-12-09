@@ -72,9 +72,8 @@ Elexon is the UK's Balancing and Settlement Code (BSC) Company, responsible for 
 
 Everything profiled for Elexon is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/elexon/](https://apis.io/providers/elexon/)** — or go straight to one of the APIs or properties below.
 
-### APIs (33)
+### APIs (34)
 
-- [Elexon Balancing Mechanism Dynamic API](https://apis.io/apis/elexon/elexon-balancing-mechanism-dynamic-api/) — Dynamic data.
 - [Elexon Balancing Mechanism Physical API](https://apis.io/apis/elexon/elexon-balancing-mechanism-physical-api/) — Physical data consists of PN, QPN, MILS, & MELS.
 - [Elexon Balancing Services Adjustment - Disaggregated API](https://apis.io/apis/elexon/elexon-balancing-services-adjustment-disaggregated-api/) — Adjustment actions (DISBSAD) for a given settlement period, or summarised by settlement period over a time range.
 - [Elexon Balancing Services Adjustment - Net API](https://apis.io/apis/elexon/elexon-balancing-services-adjustment-net-api/) — Net balancing services adjustment data (NETBSAD), provided as a time series or filtered to events.
@@ -107,6 +106,8 @@ Everything profiled for Elexon is published on APIs.io rather than in this repos
 - [Elexon System forecast API](https://apis.io/apis/elexon/elexon-system-forecast-api/) — Transmission System forecasts
 - [Elexon Temperature API](https://apis.io/apis/elexon/elexon-temperature-api/) — Daily average & reference temperatures.
 - [Elexon Insights API](https://apis.io/apis/elexon/elexon-insights-api/) — REST API providing balancing mechanism data and other market information.
+- [Elexon Balancing Mechanism Dynamic API](https://apis.io/apis/elexon/elexon-balancing-mechanism-dynamic-api/) — Dynamic data.
+- [Elexon SAA Market Reports API](https://apis.io/apis/elexon/elexon-saa-market-reports-api/) — Market reports derived from SAA settlement data (I014).
 
 ### Published properties
 
